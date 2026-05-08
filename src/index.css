@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-xl;
+  }
+  .glass-dark {
+    @apply bg-slate-900/70 backdrop-blur-xl border border-slate-700/50 shadow-xl;
+  }
+  
+  .glass-card {
+    @apply bg-white/50 backdrop-blur-md border border-white/20 shadow-md;
+  }
+  .glass-card-dark {
+    @apply bg-slate-800/50 backdrop-blur-md border border-slate-700/30 shadow-md;
+  }
+}
+
+html, body, #root {
+  @apply h-full antialiased transition-colors duration-300;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-slate-700;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-600;
+}
